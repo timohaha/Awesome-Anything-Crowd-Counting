@@ -17,4 +17,5 @@
 - <a name="FSSA"></a>[**FSAA**]Few-Shot Scene Adaptive Crowd Counting Using Meta-Learning（**WACV,2020**）[[paper](https://arxiv.org/abs/2002.00264)][[code](https://github.com/maheshkkumar/fscc)]![GitHub stars](http://img.shields.io/github/stars/maheshkkumar/fscc.svg?logo=github&label=Stars)
 
 ### Zero-shot（零样本）
-- （待补充）
+- <a name="T2ICount"></a>**[T2ICount]** T2ICount: Enhancing Cross-modal Understanding for Zero-Shot Counting (**CVPR，2025**)[[paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Qian_T2ICount_Enhancing_Cross-modal_Understanding_for_Zero-Shot_Counting_CVPR_2025_paper.pdf)][[code](https://github.com/cha15yq/T2ICount)]
+- <a name="ZSC"></a>**[ZSC]** Zero-shot Object Counting (**CVPR，2023**)[[paper](https://arxiv.org/abs/2303.02001)][[code](https://github.com/cvlab-stonybrook/zero-shot-counting)]![GitHub stars](http://img.shields.io/github/stars/cvlab-stonybrook/zero-shot-counting.svg?logo=github&label=Stars)
