@@ -51,7 +51,7 @@
 
 ## Metrics
 
-- 计数回归指标（三大主干通用，最常用）：MAE(Mean Absolute Error，平均绝对误差)； MSE(Mean Squared Error，均方误差)/ RMSE(均方根误差)； MDE / 平均偏差(Mean Deviation Error)；NAE();SRE();
+- 计数回归指标（三大主干通用，最常用）：MAE(Mean Absolute Error，平均绝对误差)； MSE(Mean Squared Error，均方误差)/ RMSE(均方根误差)； MDE / 平均偏差(Mean Deviation Error)；NAE(Normalized Absolute Error,归一化绝对误差);SRE(Squared Relative Error,平方相对误差);
 - 检测 / 定位计数指标：Precision / Recall / F1； AP（Average Precision，点定位平均精度）
 - 视频时序计数指标：MOTA（Multiple Object Tracking Accuracy）
 - 空间分布评估指标（针对密集/车辆计数场景）：GAME (Grid Average Mean Absolute Error, 网格平均绝对误差)
