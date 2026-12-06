@@ -3,24 +3,29 @@
 > 计数任务常用评价指标定义。公式为标准定义；**具体以各论文采用口径为准**，不同论文个别指标定义可能不同，引用时注明。
 > 首批 5 篇论文实际使用的指标已在各指标下标注，条目见文末[使用论文条目库](#使用论文条目库)。
 
-## 一、计数回归指标（三大主干通用，最常用）
+
+
+## 一、计数回归指标（计数回归主干最常用；其中 MAE / MSE 为三大主干通用）
 
 ### MAE（Mean Absolute Error，平均绝对误差）
-
 - 公式：`MAE = (1/N) Σ |yᵢ − ŷᵢ|`
 - 方向：**越低越好**。
-- 说明：计数任务第一主指标，反映平均计数偏差，对异常误差不敏感。
-- 本批使用：[FSCC](#fscc)、[CS-SLR](#cs-slr)、[FE-VOC](#fe-voc)、[CrowdNet](#crowdnet)、[GP-WS](#gp-ws)、[DeepCount](deepcount)、[Stacked-Pool](#stacked-pool)、[M-SFANet](#m-sfanet)、[FCNCC](#fcncc)、[Hydra-CNN](#hydra-cnn)、[MCNN](#mcnn) 、[EDC](#EDC)、[CHS-Net](#chs-net)、[SAFECount](#safecount)。
-
+- 说明：计数任务第一主指标，反映平均计数偏差，对异常误差不敏感。**三大主干通用**。
+- 本批使用：[FSCC](#fscc)、[CS-SLR](#cs-slr)、[FE-VOC](#fe-voc)、[CrowdNet](#crowdnet)、[GP-WS](#gp-ws)、[DeepCount](deepcount)、[Stacked-Pool](#stacked-pool)、[M-SFANet](#m-sfanet)、[FCNCC](#fcncc)、[Hydra-CNN](#hydra-cnn)、[MCNN](#mcnn) 、[EDC](#EDC)、[CHS-Net](#chs-net)、[SAFECount](#safecount)、[T2ICount](#t2icount)、[ZSC](#zsc)。
+  
 ### MSE（Mean Squared Error，均方误差）/ RMSE（均方根误差）
-
 - 公式：`MSE = (1/N) Σ (yᵢ − ŷᵢ)²`；`RMSE = √MSE`
 - 方向：**越低越好**。
-- 说明：对大误差平方放大，惩罚高估 / 低估较多的样本，常与 MAE 并列报告。
-- 本批使用：MSE —— [CS-SLR](#cs-slr)、[CHS-Net](#chs-net)；RMSE —— [FSCC](#fscc)、[DeepCount](deepcount)、[MSCNN](#mscnn)、[Stacked-Pool](#stacked-pool)、[M-SFANet](#m-sfanet)、[FCNCC](#fcncc)、[MCNN](#mcnn) 、[EDC](#EDC)、[SAFECount](#safecount)。
+- 说明：对大误差平方放大，惩罚高估 / 低估较多的样本，常与 MAE 并列报告。**三大主干通用**。
+- 本批使用：MSE —— [CS-SLR](#cs-slr)、[CHS-Net](#chs-net)；RMSE —— [FSCC](#fscc)、[DeepCount](deepcount)、[MSCNN](#mscnn)、[Stacked-Pool](#stacked-pool)、[M-SFANet](#m-sfanet)、[FCNCC](#fcncc)、[MCNN](#mcnn) 、[EDC](#EDC)、[SAFECount](#safecount)、[T2ICount](#t2icount)、[ZSC](#zsc)。
+
+### NAE / SRE（归一化绝对误差 / 平方相对误差）
+- 公式： `NAE = (1/N) Σ |yᵢ − ŷᵢ| / yᵢ`、`SRE = √[ (1/N) Σ (yᵢ − ŷᵢ)² / yᵢ ]`
+- 方向：**越低越好**。
+- 说明：与 MAE / RMSE 对每个样本“一视同仁”不同，NAE / SRE 以真实计数 `yᵢ` 为分母进行归一化，**低密度样本的误差会被放大**，能更敏感地反映模型在“目标较少”场景下的相对偏差。两者常作为 MAE、MSE 之外的额外指标并列报告；**主要用于计数回归主干，非三大主干通用**；引用时注意个别论文的归一化口径可能略有差异。
+- 本批使用：[ZSC](#zsc)。
 
 ### MDE / 平均偏差（Mean Deviation Error）
-
 - 公式：`MDE = (1/N) Σ |δᵢ − δᵢ^w| / δᵢ`（各论文归一化口径略有差异）
 - 方向：**越低越好**。
 - 说明：按真实数量归一化的偏差；**各论文口径略有差异**，引用时核对定义。
