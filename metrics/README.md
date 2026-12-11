@@ -11,13 +11,13 @@
 - 公式：`MAE = (1/N) Σ |yᵢ − ŷᵢ|`
 - 方向：**越低越好**。
 - 说明：计数任务第一主指标，反映平均计数偏差，对异常误差不敏感。**三大主干通用**。
-- 本批使用：[FSCC](#fscc)、[CS-SLR](#cs-slr)、[FE-VOC](#fe-voc)、[CrowdNet](#crowdnet)、[GP-WS](#gp-ws)、[DeepCount](deepcount)、[Stacked-Pool](#stacked-pool)、[M-SFANet](#m-sfanet)、[FCNCC](#fcncc)、[Hydra-CNN](#hydra-cnn)、[MCNN](#mcnn) 、[EDC](#EDC)、[CHS-Net](#chs-net)、[SAFECount](#safecount)、[T2ICount](#t2icount)、[ZSC](#zsc)。
+- 本批使用：[FSCC](#fscc)、[CS-SLR](#cs-slr)、[FE-VOC](#fe-voc)、[CrowdNet](#crowdnet)、[GP-WS](#gp-ws)、[DeepCount](deepcount)、[Stacked-Pool](#stacked-pool)、[M-SFANet](#m-sfanet)、[FCNCC](#fcncc)、[Hydra-CNN](#hydra-cnn)、[MCNN](#mcnn) 、[EDC](#EDC)、[CHS-Net](#chs-net)、[SAFECount](#safecount)、[T2ICount](#t2icount)、[ZSC](#zsc)、[URM](#urm)。
   
 ### MSE（Mean Squared Error，均方误差）/ RMSE（均方根误差）
 - 公式：`MSE = (1/N) Σ (yᵢ − ŷᵢ)²`；`RMSE = √MSE`
 - 方向：**越低越好**。
 - 说明：对大误差平方放大，惩罚高估 / 低估较多的样本，常与 MAE 并列报告。**三大主干通用**。
-- 本批使用：MSE —— [CS-SLR](#cs-slr)、[CHS-Net](#chs-net)；RMSE —— [FSCC](#fscc)、[DeepCount](deepcount)、[MSCNN](#mscnn)、[Stacked-Pool](#stacked-pool)、[M-SFANet](#m-sfanet)、[FCNCC](#fcncc)、[MCNN](#mcnn) 、[EDC](#EDC)、[SAFECount](#safecount)、[T2ICount](#t2icount)、[ZSC](#zsc)。
+- 本批使用：MSE —— [CS-SLR](#cs-slr)、[CHS-Net](#chs-net)；RMSE —— [FSCC](#fscc)、[DeepCount](deepcount)、[MSCNN](#mscnn)、[Stacked-Pool](#stacked-pool)、[M-SFANet](#m-sfanet)、[FCNCC](#fcncc)、[MCNN](#mcnn) 、[EDC](#EDC)、[SAFECount](#safecount)、[T2ICount](#t2icount)、[ZSC](#zsc)、[URM](#urm)。
 
 ### NAE / SRE（归一化绝对误差 / 平方相对误差）
 - 公式： `NAE = (1/N) Σ |yᵢ − ŷᵢ| / yᵢ`、`SRE = √[ (1/N) Σ (yᵢ − ŷᵢ)² / yᵢ ]`
@@ -67,6 +67,7 @@
 <a name="使用论文条目库"></a>
 
 ## 使用论文条目库
+- <a name="URM"></a>**[URM]** Single Domain Generalization for Few-Shot Counting via Universal Representation Matching (**CVPR,2025**)[[paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Chen_Single_Domain_Generalization_for_Few-Shot_Counting_via_Universal_Representation_Matching_CVPR_2025_paper.pdf)][[code](https://github.com/jbr97/URM)]
 - <a name="T2ICount"></a>**[T2ICount]** T2ICount: Enhancing Cross-modal Understanding for Zero-Shot Counting (**CVPR，2025**)[[paper](https://openaccess.thecvf.com/content/CVPR2025/papers/Qian_T2ICount_Enhancing_Cross-modal_Understanding_for_Zero-Shot_Counting_CVPR_2025_paper.pdf)][[code](https://github.com/cha15yq/T2ICount)]
 - <a name="ZSC"></a>**[ZSC]** Zero-shot Object Counting (**CVPR，2023**)[[paper](https://arxiv.org/abs/2303.02001)][[code](https://github.com/cvlab-stonybrook/zero-shot-counting)]![GitHub stars](http://img.shields.io/github/stars/cvlab-stonybrook/zero-shot-counting.svg?logo=github&label=Stars)
 - <a name="SAFECount"></a>**[SAFECount]** Few-Shot Object Counting With Similarity-Aware Feature Enhancement (**WACV，2023**)[[paper](https://arxiv.org/abs/2201.08959)] [[code](https://github.com/zhiyuanyou/SAFECount)]![GitHub stars](http://img.shields.io/github/stars/zhiyuanyou/SAFECount.svg?logo=github&label=Stars)
