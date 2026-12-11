@@ -77,4 +77,4 @@
 - Insects（昆虫）：（待补充）
 - Marine mammals（海洋哺乳动物）：（待补充）
 - Camera-trap mammals（红外相机兽类）：（待补充）
-- Other（其他）：TRONCOS(车辆)、CARPK(车辆)、PUCPR+(车辆)、FSC-147(多类别通用目标（147 类，人 / 动物 / 车辆 / 日常物品等）)、FSC-147-S(多类别通用目标(非主导类别))
+- Other（其他）：TRONCOS(车辆)、CARPK(车辆)、PUCPR+(车辆)、FSC-147(多类别通用目标（147 类，人 / 动物 / 车辆 / 日常物品等）)、FSC-147-S(多类别通用目标(非主导类别))、FSCD-LVIS
