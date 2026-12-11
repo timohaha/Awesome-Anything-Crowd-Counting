@@ -44,8 +44,10 @@
 | TRONCOS | 车辆 (Vehicle) | 高速公路及城市交通拥堵监控 | 1,244张图像, 46,796辆车 | 车辆中心点 (Point) + ROI | 官方提供 Train / Val / Test (常用5折) | [[Page](https://gram.web.uah.es/data/datasets/trancos/)] |
 | FSC-147 | 多类别通用目标（147 类，人 / 动物 / 车辆 / 日常物品等） | 网络图像，多类别多样场景 | 6,135 张图像 / 147 类；单图 7–3,701 个目标（平均 56） | Point（目标中心点）+ Box（3 张 exemplar 框） | 训练 89 类 / 验证 29 类 / 测试 29 类（类别互斥，3-shot）；作者另设 4 折交叉验证（36/37/37/37 类，2033/1761/1239/1113 图），1-shot 与 3-shot | [[Homepage](https://github.com/cvlab-stonybrook/LearningToCountEverything)] [[Download](https://drive.google.com/file/d/1ymDYrGs9DSRicfZbSCDiOu0ikGDh5k6S/view?usp=sharing)] |
 | FSC-147-S | 多类别通用目标（**非主导类别**） | 网络图像，多类别多样场景（FSC-147 子集） | **196 张图像**；每图至少含 2 个不同类别；标注目标平均 **4.6** 个实例（非主导），主导类别平均 **49.4** 个实例 | Point（重新标注，针对非主导类别） | **评估子集**（196 张图像，无独立训练/验证划分；用于测试时评估文本敏感性） | [[Homepage](https://github.com/cha15yq/T2ICount/blob/main/FSC-147-S.json)] |
+| FSCD-LVIS | 多类别通用目标（**377 类**，源自 LVIS，涵盖人、动物、车辆、日常物品等长尾类别） | 复杂真实场景，每图包含**多个类别**且每类有多个实例，存在遮挡、尺寸/形状差异大等情况 | **6,196 张图像 / 377 类**（原始论文表格记为 372 类 / 6,195 张，统计口径略有差异）；单图目标数覆盖 **20 至 70+** 的宽范围 | **Point（目标中心点）** + **Box**；训练集每张图随机提供 **3 个 exemplar 边界框**；由于源自 LVIS，底层具备所有目标的框标注，但 FSCD 设定下的训练监督以点标注和 exemplar 框为主 | 训练 **4,000** / 验证 **1,181** / 测试 **1,014**；另设 **unseen test set**，确保测试类别在训练中未出现，用于评估对未见类别的泛化能力 | [[Homepage](https://github.com/VinAIResearch/Counting-DETR)] [[Download](https://drive.google.com/drive/folders/14qzZaV4S8EBUj3yEkgrDQC7iErHxSPjl?usp=sharing)] |
 | CARPK | 车辆 (Vehicle) | 无人机俯视停车场（4 个停车场，约 40m 高度） | 1,448 张图像 / 89,777 辆车 | Box（每车边界框，左上+右下点） | 3 个停车场训练 / 1 个停车场测试（按场景划分）；支持图从训练集采样 5 张 | [[Homepage](https://lafi.github.io/LPN/)] |
 | PUCPR+ | 车辆 (Vehicle) | 教学楼高层俯视停车场 | 125 张图像 / 16,916 辆车 | Box（每车边界框） | 原文未详述；支持图从训练集采样 5 张 | [[Homepage](https://lafi.github.io/LPN/)] |
+
 
 
 
